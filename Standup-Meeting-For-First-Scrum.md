@@ -1,0 +1,1 @@
+The first standup meeting went very well.  The scrum master was very on top of what the team had to accomplish for the first scrum.  All team members were on the same page and were very attentive to the scrum master.  The scrum master was good at taking initiative.
