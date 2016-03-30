@@ -1,0 +1,1 @@
+Overall, the first scrum was productive.  Julian was able to accomplish all assigned tasks.  Simon and Denis created the general layout of the website and created the "Creators" page.  However, they were having some trouble determining how to imoprove the looks of the website and its multiple pages using bootstrap.
