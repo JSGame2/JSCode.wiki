@@ -1,0 +1,3 @@
+Members of the group were attentive as they listened to the motivating and organized scrum master explain how he thought the team should take on the second scrum.  The members stood up and the meeting took place in an isolated area so that outside distractions were at a minimum.  The scrum master also opened the floor to other members to express their ideas on how they thought the team should take on the second scrum.  
+
+Julian and Kazakov were assigned the role of adjusting the speeds of the characters and creating a message indicating that the game is over and a player has won.  Denis is adding content and CSS to the rules pages.  
