@@ -1,1 +1,3 @@
 The first standup meeting went very well.  The scrum master was very on top of what the team had to accomplish for the first scrum.  All team members were on the same page and were very attentive to the scrum master.  The scrum master was good at taking initiative.
+
+We assigned jobs for each member of the team present that day.  Julian was assigned the role of creating traps in the maze for both characters (e.g. slow down, speed up and flip key traps), Simon was assigned the job of creating the outline of the website and connecting different links.  Denis was assigned the role of formatting the home page with CSS to improve its aesthetics.   
