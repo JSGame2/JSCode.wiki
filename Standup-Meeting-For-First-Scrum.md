@@ -1,5 +1,7 @@
 The first standup meeting went very well.  The scrum master was very on top of what the team had to accomplish for the first scrum.  All team members were on the same page and were very attentive to the scrum master.  The scrum master was good at taking initiative.
 
-We assigned jobs for each member of the team present that day.  Julian was assigned the role of creating traps in the maze for both characters (e.g. slow down, speed up and flip key traps), Simon was assigned the job of creating the outline of the website and connecting different links.  Denis was assigned the role of formatting the home page with CSS to improve its aesthetics.   
-
-All members created a plan to inform Kazakov on the progress we will make to keep him up to date and prepared for the next scrum.  We planned to message him and commit the code to the repository so he can access it.
+**Assigned Tasks:**
+- **Julian: Javascript** - Creates the board and maze, as well as collision detection between players and the maze.
+- **Alex: Javascript** - Creates smooth key input and movement for the characters
+- **Denis: HTML** - Finds all the icons and images for the game. Found player and button icons.
+- **Simon: HTML** - Creates the HTML page for the creators, as well as documenting the wiki.
