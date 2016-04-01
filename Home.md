@@ -1,4 +1,4 @@
-## Welcome to the JSCode wiki!
+**Welcome to the JSCode wiki!**
 
 This gives a detailed account of our agile scrum development process.
 
