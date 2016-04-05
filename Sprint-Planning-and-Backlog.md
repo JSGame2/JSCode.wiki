@@ -7,10 +7,14 @@
 ### The game we chose:
 - CHASE
 
-### The features that we want in this game:
-- Two player game – 1 player chases a target, the other player chases the first player
-- Both players are restricted inside a maze
-- Point goes to whatever player reaches their target first
-- Booby traps in the maze affect both players
-- Player 1 and 2 start in opposite corners, the target starts in the middle
-- There are random mystery boxes that either player can pick up with special powers
+### Sprint Backlog:
+- Rectangluar board
+- Two players with different icons
+- Players are moved by the WASD and arrow keys
+- A maze in the board that players can't pass through
+- Player 1 wants to hit the target, Player 2 wants to catch Player 1
+- The game ends when one of the two accomplishes their goal
+- The game has a home screen, pause screen, and game over screen
+- Has a rules page explaining the game and a creators page explaining the team
+- The board has traps in it that have good or bad effects on players
+- Add animation for the players - using a sprite sheet
